@@ -1,0 +1,387 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Asfaltujemy To - Utwardzanie Dróg, Placów i Podjazdów | Mazowieckie, Lubelskie, Podlaskie</title>
+    <meta name="description" content="Profesjonalne utwardzanie prywatnych dróg, placów i podjazdów. Solidnie, szybko i na lata! ☎️ 690-019-375, 509-896-164">
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' fill='%230D0D0D'/><text x='50' y='70' font-size='60' text-anchor='middle' fill='%23FF6B00' font-family='Arial, sans-serif' font-weight='bold'>A</text></svg>">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&family=Poppins:wght@700;800;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="https://unpkg.com/aos@2.3.1/dist/aos.css">
+</head>
+<body>
+
+<!-- NAVBAR -->
+<nav class="navbar">
+    <div class="container">
+        <div class="nav-wrapper">
+            <a href="#" class="logo">
+                <div class="logo-icon" style="background:var(--dark-lighter);border:2px dashed rgba(255,107,0,0.3);font-size:0.75rem;color:var(--gray);">LOGO</div>
+                <span>Asfaltujemy<span class="gradient-text">.to</span></span>
+            </a>
+            <div class="nav-menu">
+                <a href="#uslugi">Usługi</a>
+                <a href="#o-nas">O nas</a>
+                <a href="#realizacje">Realizacje</a>
+                <a href="#kontakt">Kontakt</a>
+            </div>
+            <a href="tel:690019375" class="nav-cta">📞 Zadzwoń</a>
+            <div class="hamburger" onclick="toggleMenu()">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </div>
+</nav>
+
+<!-- MOBILE MENU -->
+<div class="mobile-menu" id="mobileMenu">
+    <span class="mobile-close" onclick="toggleMenu()">✕</span>
+    <a href="#uslugi" onclick="toggleMenu()">Usługi</a>
+    <a href="#o-nas" onclick="toggleMenu()">O nas</a>
+    <a href="#realizacje" onclick="toggleMenu()">Realizacje</a>
+    <a href="#kontakt" onclick="toggleMenu()">Kontakt</a>
+    <a href="tel:690019375" class="btn btn-primary">📞 Zadzwoń</a>
+</div>
+
+<!-- HERO -->
+<section class="hero">
+    <div class="hero-bg"></div>
+    <div class="container">
+        <div class="hero-content">
+            <div class="hero-badge">
+                🚧 Profesjonalne Utwardzanie Nawierzchni
+            </div>
+            <h1 class="hero-title">
+                <span class="gradient-text">Asfaltujemy</span> Twoje Drogi
+            </h1>
+            <p class="hero-subtitle">
+                Utwardzamy prywatne drogi, place i podjazdy. Solidnie, szybko i na lata! Działamy w województwach: mazowieckim, lubelskim, podlaskim i łódzkim.
+            </p>
+            <div class="hero-cta">
+                <a href="tel:690019375" class="btn btn-secondary">📞 690-019-375</a>
+                <a href="tel:509896164" class="btn btn-secondary">📞 509-896-164</a>
+            </div>
+            <div class="hero-stats">
+                <div class="stat-item">
+                    <div class="stat-number">500+</div>
+                    <div class="stat-label">Zrealizowanych projektów</div>
+                </div>
+                <div class="stat-item">
+                    <div class="stat-number">100%</div>
+                    <div class="stat-label">Zadowolonych klientów</div>
+                </div>
+                <div class="stat-item">
+                    <div class="stat-number">4</div>
+                    <div class="stat-label">Województwa</div>
+                </div>
+                <div class="stat-item">
+                    <div class="stat-number">10+</div>
+                    <div class="stat-label">Lat doświadczenia</div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- USŁUGI -->
+<section id="uslugi" class="services">
+    <div class="container">
+        <div class="section-header" data-aos="fade-up">
+            <span class="section-label">Nasze Usługi</span>
+            <h2 class="section-title">Co <span class="gradient-text">Oferujemy</span></h2>
+            <p class="section-subtitle">Kompleksowe usługi utwardzania nawierzchni</p>
+        </div>
+
+        <div class="services-grid">
+            <div class="service-card" data-aos="fade-up" data-aos-delay="100">
+                <div class="service-icon">🛣️</div>
+                <h3 class="service-title">Utwardzanie Dróg Prywatnych</h3>
+                <p class="service-description">Profesjonalne asfaltowanie dróg dojazdowych do posesji</p>
+                <ul class="service-features">
+                    <li>Przygotowanie podbudowy</li>
+                    <li>Układanie asfaltu</li>
+                    <li>Wyrównanie i zagęszczenie</li>
+                    <li>Gwarancja na wykonane prace</li>
+                </ul>
+            </div>
+
+            <div class="service-card" data-aos="fade-up" data-aos-delay="200">
+                <div class="service-icon">🚗</div>
+                <h3 class="service-title">Podjazdy i Parkingi</h3>
+                <p class="service-description">Trwałe nawierzchnie pod samochody i ciężki sprzęt</p>
+                <ul class="service-features">
+                    <li>Podjazdy do garaży</li>
+                    <li>Miejsca parkingowe</li>
+                    <li>Wzmocniona podbudowa</li>
+                    <li>Odprowadzenie wody</li>
+                </ul>
+            </div>
+
+            <div class="service-card" data-aos="fade-up" data-aos-delay="300">
+                <div class="service-icon">🏗️</div>
+                <h3 class="service-title">Place i Tereny Przemysłowe</h3>
+                <p class="service-description">Utwardzanie dużych powierzchni dla firm i gospodarstw</p>
+                <ul class="service-features">
+                    <li>Place manewrowe</li>
+                    <li>Tereny składowe</li>
+                    <li>Drogi wewnętrzne</li>
+                    <li>Wytrzymałość na ciężki sprzęt</li>
+                </ul>
+            </div>
+
+            <div class="service-card" data-aos="fade-up" data-aos-delay="100">
+                <div class="service-icon">🔧</div>
+                <h3 class="service-title">Naprawa Nawierzchni</h3>
+                <p class="service-description">Renowacja i naprawa istniejących powierzchni asfaltowych</p>
+                <ul class="service-features">
+                    <li>Łatanie dziur i ubytków</li>
+                    <li>Wyrównywanie nierówności</li>
+                    <li>Nakładki asfaltowe</li>
+                    <li>Szybka realizacja</li>
+                </ul>
+            </div>
+
+            <div class="service-card" data-aos="fade-up" data-aos-delay="200">
+                <div class="service-icon">🌧️</div>
+                <h3 class="service-title">Odwodnienie</h3>
+                <p class="service-description">Systemy odprowadzania wody dla trwałości nawierzchni</p>
+                <ul class="service-features">
+                    <li>Spadki i korytkowanie</li>
+                    <li>Wpusty i kratki</li>
+                    <li>Rynny odwadniające</li>
+                    <li>Ochrona przed wodą</li>
+                </ul>
+            </div>
+
+            <div class="service-card" data-aos="fade-up" data-aos-delay="300">
+                <div class="service-icon">📐</div>
+                <h3 class="service-title">Projektowanie i Doradztwo</h3>
+                <p class="service-description">Pomoc w wyborze najlepszego rozwiązania</p>
+                <ul class="service-features">
+                    <li>Bezpłatna wycena</li>
+                    <li>Dobór technologii</li>
+                    <li>Pomiar i projekt</li>
+                    <li>Doradztwo techniczne</li>
+                </ul>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- O NAS -->
+<section id="o-nas" class="about">
+    <div class="container">
+        <div class="about-grid">
+            <div data-aos="fade-right">
+                <span class="section-label">O Nas</span>
+                <h2 class="section-title">Solidnie, Szybko <span class="gradient-text">i na Lata</span></h2>
+                <p class="about-text">
+                    Asfaltujemy To to firma specjalizująca się w profesjonalnym utwardzaniu nawierzchni. Realizujemy projekty dla klientów prywatnych i firm w województwach: mazowieckim, lubelskim, podlaskim i łódzkim.
+                </p>
+                <p class="about-text">
+                    Dysponujemy nowoczesnym sprzętem i doświadczoną ekipą, co pozwala nam wykonywać prace szybko i solidnie. Każda realizacja jest dla nas ważna - od małego podjazdu po duży plac przemysłowy.
+                </p>
+                <div class="about-features">
+                    <div class="about-feature">
+                        <div class="feature-icon">✓</div>
+                        <div>
+                            <h4>Profesjonalny sprzęt</h4>
+                            <p>Nowoczesne maszyny do układania i zagęszczania asfaltu</p>
+                        </div>
+                    </div>
+                    <div class="about-feature">
+                        <div class="feature-icon">✓</div>
+                        <div>
+                            <h4>Doświadczona ekipa</h4>
+                            <p>Wykwalifikowani pracownicy z wieloletnim doświadczeniem</p>
+                        </div>
+                    </div>
+                    <div class="about-feature">
+                        <div class="feature-icon">✓</div>
+                        <div>
+                            <h4>Gwarancja jakości</h4>
+                            <p>Solidne wykonanie i trwałość na lata</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="about-cta">
+                    <a href="tel:690019375" class="btn btn-primary">📞 Zadzwoń po wycenę</a>
+                </div>
+            </div>
+            <div data-aos="fade-left">
+                <div style="border-radius:1.5rem;overflow:hidden;box-shadow:0 25px 50px rgba(255,107,0,0.3);background:var(--dark-lighter);height:500px;display:flex;align-items:center;justify-content:center;border:2px dashed rgba(255,107,0,0.3);">
+                    <span style="font-size:2rem;color:var(--gray);font-weight:700;">ZDJĘCIE</span>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- REALIZACJE -->
+<section id="realizacje" class="gallery">
+    <div class="container">
+        <div class="section-header" data-aos="fade-up">
+            <span class="section-label">Realizacje</span>
+            <h2 class="section-title">Nasze <span class="gradient-text">Projekty</span></h2>
+            <p class="section-subtitle">Zobacz efekty naszej pracy</p>
+        </div>
+        <div class="gallery-grid">
+            <div class="gallery-item" data-aos="zoom-in" data-aos-delay="100">
+                <div style="width:100%;height:100%;display:flex;align-items:center;justify-content:center;background:var(--dark-lighter);border:2px dashed rgba(255,107,0,0.3);">
+                    <span style="font-size:1.5rem;color:var(--gray);font-weight:700;">ZDJĘCIE</span>
+                </div>
+            </div>
+            <div class="gallery-item" data-aos="zoom-in" data-aos-delay="200">
+                <div style="width:100%;height:100%;display:flex;align-items:center;justify-content:center;background:var(--dark-lighter);border:2px dashed rgba(255,107,0,0.3);">
+                    <span style="font-size:1.5rem;color:var(--gray);font-weight:700;">ZDJĘCIE</span>
+                </div>
+            </div>
+            <div class="gallery-item" data-aos="zoom-in" data-aos-delay="300">
+                <div style="width:100%;height:100%;display:flex;align-items:center;justify-content:center;background:var(--dark-lighter);border:2px dashed rgba(255,107,0,0.3);">
+                    <span style="font-size:1.5rem;color:var(--gray);font-weight:700;">ZDJĘCIE</span>
+                </div>
+            </div>
+            <div class="gallery-item" data-aos="zoom-in" data-aos-delay="100">
+                <div style="width:100%;height:100%;display:flex;align-items:center;justify-content:center;background:var(--dark-lighter);border:2px dashed rgba(255,107,0,0.3);">
+                    <span style="font-size:1.5rem;color:var(--gray);font-weight:700;">ZDJĘCIE</span>
+                </div>
+            </div>
+            <div class="gallery-item" data-aos="zoom-in" data-aos-delay="200">
+                <div style="width:100%;height:100%;display:flex;align-items:center;justify-content:center;background:var(--dark-lighter);border:2px dashed rgba(255,107,0,0.3);">
+                    <span style="font-size:1.5rem;color:var(--gray);font-weight:700;">ZDJĘCIE</span>
+                </div>
+            </div>
+            <div class="gallery-item" data-aos="zoom-in" data-aos-delay="300">
+                <div style="width:100%;height:100%;display:flex;align-items:center;justify-content:center;background:var(--dark-lighter);border:2px dashed rgba(255,107,0,0.3);">
+                    <span style="font-size:1.5rem;color:var(--gray);font-weight:700;">ZDJĘCIE</span>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- KONTAKT -->
+<section id="kontakt" class="contact-section">
+    <div class="container">
+        <div class="section-header" data-aos="fade-up">
+            <span class="section-label">Kontakt</span>
+            <h2 class="section-title">Skontaktuj się <span class="gradient-text">z nami</span></h2>
+            <p class="section-subtitle">Zadzwoń lub napisz - bezpłatna wycena</p>
+        </div>
+
+        <div class="contact-grid">
+            <div data-aos="fade-right">
+                <div class="contact-items">
+                    <a href="tel:690019375" class="contact-item">
+                        <div class="contact-item-icon">📞</div>
+                        <div class="contact-item-text">
+                            <strong>Telefon 1</strong>
+                            <span>690-019-375</span>
+                        </div>
+                    </a>
+                    <a href="tel:509896164" class="contact-item">
+                        <div class="contact-item-icon">📞</div>
+                        <div class="contact-item-text">
+                            <strong>Telefon 2</strong>
+                            <span>509-896-164</span>
+                        </div>
+                    </a>
+                    <div class="contact-item">
+                        <div class="contact-item-icon">📍</div>
+                        <div class="contact-item-text">
+                            <strong>Zasięg działania</strong>
+                            <span>Mazowieckie, Lubelskie, Podlaskie, Łódzkie</span>
+                        </div>
+                    </div>
+                    <a href="https://www.tiktok.com/@asfaltujemy.to" target="_blank" class="contact-item">
+                        <div class="contact-item-icon">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
+                                <path d="M19.59 6.69a4.83 4.83 0 0 1-3.77-4.25V2h-3.45v13.67a2.89 2.89 0 0 1-5.2 1.74 2.89 2.89 0 0 1 2.31-4.64 2.93 2.93 0 0 1 .88.13V9.4a6.84 6.84 0 0 0-1-.05A6.33 6.33 0 0 0 5 20.1a6.34 6.34 0 0 0 10.86-4.43v-7a8.16 8.16 0 0 0 4.77 1.52v-3.4a4.85 4.85 0 0 1-1-.1z"/>
+                            </svg>
+                        </div>
+                        <div class="contact-item-text">
+                            <strong>TikTok</strong>
+                            <span>@asfaltujemy.to</span>
+                        </div>
+                    </a>
+                </div>
+            </div>
+            <div data-aos="fade-left">
+                <div style="background:var(--dark-lighter);border:1px solid rgba(255,107,0,0.2);border-radius:1rem;padding:2.5rem;">
+                    <h3 style="font-size:1.5rem;margin-bottom:1rem;color:white;">Bezpłatna wycena</h3>
+                    <p style="color:rgba(255,255,255,0.6);margin-bottom:2rem;line-height:1.7;">
+                        Zadzwoń lub napisz - przygotujemy dla Ciebie bezpłatną wycenę. Odpowiemy na wszystkie pytania i pomożemy wybrać najlepsze rozwiązanie.
+                    </p>
+                    <div style="display:flex;flex-direction:column;gap:1rem;">
+                        <a href="tel:690019375" class="btn btn-primary" style="width:100%;justify-content:center;">📞 690-019-375</a>
+                        <a href="tel:509896164" class="btn btn-secondary" style="width:100%;justify-content:center;">📞 509-896-164</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+    <div class="container">
+        <div class="footer-content">
+            <div class="footer-brand">
+                <div class="logo">
+                    <div class="logo-icon" style="background:var(--dark-lighter);border:2px dashed rgba(255,107,0,0.3);font-size:0.75rem;color:var(--gray);">LOGO</div>
+                    <span>Asfaltujemy<span class="gradient-text">.to</span></span>
+                </div>
+                <p>Profesjonalne utwardzanie dróg, placów i podjazdów. Solidnie, szybko i na lata!</p>
+            </div>
+            <div>
+                <h4 class="footer-title">Szybkie linki</h4>
+                <div class="footer-links">
+                    <a href="#uslugi">Usługi</a>
+                    <a href="#o-nas">O nas</a>
+                    <a href="#realizacje">Realizacje</a>
+                    <a href="#kontakt">Kontakt</a>
+                </div>
+            </div>
+            <div>
+                <h4 class="footer-title">Kontakt</h4>
+                <div class="footer-links">
+                    <a href="tel:690019375">📞 690-019-375</a>
+                    <a href="tel:509896164">📞 509-896-164</a>
+                    <a href="https://www.tiktok.com/@asfaltujemy.to" target="_blank">TikTok</a>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 Asfaltujemy To. Wszystkie prawa zastrzeżone.</p>
+            <div class="social-links">
+                <a href="https://www.tiktok.com/@asfaltujemy.to" target="_blank" class="social-link">
+                    <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor">
+                        <path d="M19.59 6.69a4.83 4.83 0 0 1-3.77-4.25V2h-3.45v13.67a2.89 2.89 0 0 1-5.2 1.74 2.89 2.89 0 0 1 2.31-4.64 2.93 2.93 0 0 1 .88.13V9.4a6.84 6.84 0 0 0-1-.05A6.33 6.33 0 0 0 5 20.1a6.34 6.34 0 0 0 10.86-4.43v-7a8.16 8.16 0 0 0 4.77 1.52v-3.4a4.85 4.85 0 0 1-1-.1z"/>
+                    </svg>
+                </a>
+            </div>
+        </div>
+    </div>
+</footer>
+
+<script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+<script src="script.js"></script>
+<script>
+AOS.init({
+    duration: 800,
+    once: true,
+    offset: 100
+});
+
+function toggleMenu() {
+    document.getElementById('mobileMenu').classList.toggle('active');
+}
+</script>
+
+</body>
+</html>
